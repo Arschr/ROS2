@@ -39,6 +39,14 @@
             <origin xyz="${xyz}" />
         </joint>
 
+        <!-- 万向轮摩擦配置 -->
+        <gazebo reference="${caster_name}_caster_link">
+            <mu1 value="0.0" />
+            <mu2 value="0.0" />
+            <kp value="100000000.0" />
+            <kd value="1.0" />
+        </gazebo>
+
     </xacro:macro>
 
 </robot>

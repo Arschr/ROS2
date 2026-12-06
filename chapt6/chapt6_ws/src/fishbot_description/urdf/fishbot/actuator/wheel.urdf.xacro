@@ -42,6 +42,14 @@
             <axis xyz="0 1 0" />
         </joint>
 
+        <!-- 驱动轮摩擦配置 -->
+        <gazebo reference="${wheel_name}_wheel_link">
+            <mu1 value="20.0" />
+            <mu2 value="20.0" />
+            <kp value="100000000.0" />
+            <kd value="1.0" />
+        </gazebo>
+
     </xacro:macro>
 
 </robot>
